@@ -37,6 +37,7 @@ app.use(bodyParser.json());
 //       day: "+0.11%",
 //     },
 //     {
+//
 //       name: "HINDUNILVR",
 //       qty: 1,
 //       avg: 2335.85,
