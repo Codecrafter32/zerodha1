@@ -99,6 +99,3 @@ npm start
 - Free-tier Render backend sleeps after 15 minutes of inactivity; first request after idle may take 30–50 seconds to respond.
 - No authentication/authorization implemented — this is a UI/data-flow clone, not a production trading system.
 
-## Acknowledgements
-
-Based on the Apna College Zerodha Clone tutorial series.
